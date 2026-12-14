@@ -148,8 +148,11 @@ public class App {
                     break;
                 case 9: updateProfile(user); break;
                 case 10:
-                    if (user.getRole().equals("JOB_SEEKER")) setMySkills(user);
-                    else System.out.println("Invalid option.");
+                    if (user.getRole().equals("JOB_SEEKER")) {
+                        setMySkills(user);
+                    } else {
+                        System.out.println("Invalid option.");
+                    }
                     break;
                 case 11:
                     if (user.getRole().equals("JOB_SEEKER")) showMatchingJobs(user);

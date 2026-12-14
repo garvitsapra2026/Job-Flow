@@ -4,10 +4,9 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 
 public class DBConnection {
-    // Use the same JDBC connection style as RailSync.
     private static final String URL = "jdbc:mysql://localhost:3306/jobportal";
     private static final String USER = "root";
-    private static final String PASSWORD = "garvit@123"; // Change if your MySQL password is different.
+    private static final String PASSWORD = "garvit@123";
 
     public static Connection getConnection() {
         try {
